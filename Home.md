@@ -1,6 +1,6 @@
 Welcome to the UnityMobilePaint wiki!
 
 # CONTENTS
-* Settings
+* [Settings](Settings)
 * API
 * FAQ
