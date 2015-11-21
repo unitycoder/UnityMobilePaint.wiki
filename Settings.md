@@ -20,4 +20,45 @@
 * When drawing & moving fast, should we connect previous position to current position with line
 * Default value: true
 
+## PaintColor
+* Current paint color
+* Type: Color32
+* Default value: Color32(255,0,0,255) (red)
+
+## Resolution Scaler
+* Scales drawing texture (1 = no change, 2 = double resolution (slower), 0.5 = half resolution (faster))
+* Type: float
+* Default value: 1
+
+## Brush Size
+* Drawing brush size (in pixels)
+* Type: int
+* Default value: 24
+
+## Brush Size Min
+* Minimum allowed brush size
+* Type: int
+* Default value: 1
+
+## Brush Size Max
+* Maximum allowed brush size
+* Type: int
+* Default value: 64
+
+## HiQualityBrush
+* If enabled, no pixels are skipped between brush current & previous position when drawing
+* Type: bool
+* Default value: false
+
+## RealTimeTexUpdate
+* If enabled, update texture every frame. If not enabled, updated only after elapsed time defined in "TextureUpdateSpeed"
+* Type: bool
+* Default value: true
+
+## Texture Update Speed
+* 0 = update every frame (uses more cpu), 1 = update every 1 second (uses less cpu)
+* Type: float
+* Default value: 0.1
+
+
 (MORE TODO)
