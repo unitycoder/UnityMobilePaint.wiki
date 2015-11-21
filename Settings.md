@@ -60,5 +60,35 @@
 * Type: float
 * Default value: 0.1
 
+## UseAdditiveColors
+* If enabled, lerps between existing pixel color and paint color using brushAlphaStrength value
+* Type: bool
+* Default value: false
+
+## BrushAlphaStrength
+* Multiplier for additively increase color, when UseAdditiveColors is enabled
+* Type: float
+* Default value: 0.01
+
+## DrawMode
+* Current drawing mode
+* Type: DrawMode (enum)
+* Default value: Default (= paintbrush)
+
+## UseLockArea
+* If enabled, you can only draw inside the area where floodfill can reach from the point you started drawing
+* Type: bool
+* Default value: false
+
+## UseMaskLayerOnly
+* If UseLockArea and this option is enabled, then only masklayer texture is checked for locking mask area
+* Type: bool
+* Default value: false
+
+## SmoothenMaskEdges
+* If enabled, mask area is smoothed out (more pixels are sampled to find out shape edges, meaning the mask becomes  thinner, and drawing will go slightly below the mask line edges)
+* Type: bool
+* Default value: false
+
 
 (MORE TODO)
