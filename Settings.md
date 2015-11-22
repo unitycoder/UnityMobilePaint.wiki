@@ -73,7 +73,7 @@
 ## DrawMode
 * Current drawing mode
 * Type: DrawMode (enum)
-* Default value: Default (= paintbrush)
+* Default value: DrawMode.Default (=paintbrush)
 
 ## UseLockArea
 * If enabled, you can only draw inside the area where floodfill can reach from the point you started drawing
@@ -89,6 +89,22 @@
 * If enabled, mask area is smoothed out (more pixels are sampled to find out shape edges, meaning the mask becomes  thinner, and drawing will go slightly below the mask line edges)
 * Type: bool
 * Default value: false
+
+## UseThreshold
+* If enabled, locking mask detection floodfill will use give threshold to find area egdes
+* Used with UseLockArea
+* Type: bool
+* Default value: false
+
+## PaintThreshold
+* When locking area mask is generated, threshold can be used to select more pixels (0 = exact match, 255 = match anything. Value 0 would produce more jagged edges)
+* Type: int
+* Default value: 128
+
+## EraserMode
+* Current eraser mode
+* Type: EraserMode (enum)
+* Default value: EraserMode.BackgroundColor
 
 
 (MORE TODO)
