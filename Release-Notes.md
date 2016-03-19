@@ -1,3 +1,29 @@
+v1.96
+
+Note
+- See the latest info online at https://github.com/unitycoder/UnityMobilePaint
+
+Added
+- void OnDestroy() to do additional cleaning up, as mentioned in https://github.com/unitycoder/UnityMobilePaint/issues/10
+- Custom brush now supports locking mask : https://github.com/unitycoder/UnityMobilePaint/issues/26
+
+Fixed
+- Slider MouseOut Drawing : https://github.com/unitycoder/UnityMobilePaint/issues/17
+- Dublicate preview circles : https://github.com/unitycoder/UnityMobilePaint/issues/18
+- Out of memory error : https://github.com/unitycoder/UnityMobilePaint/issues/19
+- Calling InitializeEverything() gives different results on 2nd call : https://github.com/unitycoder/UnityMobilePaint/issues/20
+- Fixed line preview width : https://github.com/unitycoder/UnityMobilePaint/issues/8
+- Eraser didnt connect lines if move fast : https://github.com/unitycoder/UnityMobilePaint/issues/21
+
+Changed
+- Removed Editor/CustomMobilePaintInspector.cs (it was pretty much empty file anyways, using [Header()] instead to arrange inspector fields)
+- Rearranged inspector public fields and added Header() titles to categorize the fields
+
+Known issues (and how to report issues)
+- View & Post them here https://github.com/unitycoder/UnityMobilePaint/issues
+
+-------------------------------------------------------------------------------------------------
+
 v1.95
 
 Note
